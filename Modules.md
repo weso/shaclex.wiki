@@ -1,5 +1,5 @@
 List of modules:
-* shex: ShEx implementation
+* [shex](https://github.com/labra/shaclex/wiki/ShEx-module): ShEx implementation
 * shacl: SHACL implementation
 * srdf: Simple RDF library (generic interfaces): This module contains the only methods that are invoked when doing validation on RDF data. 
 * srdfjena: Implementation of srdf based on Jena
